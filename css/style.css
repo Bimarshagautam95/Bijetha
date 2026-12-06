@@ -5,7 +5,7 @@
  * Copyright 2011-2020 Twitter, Inc.
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
-:root {
+ :root {
   --darkforest: #17402a;
   --blue: #007bff;
   --indigo: #6610f2;
@@ -10090,3 +10090,9 @@ h6,
   background-color: #f8f6ef !important;
 }
 
+
+
+/* Sticky navbar: header.html is injected into #content, so let its children
+   belong to <body> for sticky positioning */
+#content { display: contents; }
+.bec-sticky-nav { position: -webkit-sticky; position: sticky; top: 0; z-index: 1030; background: #fff; }
